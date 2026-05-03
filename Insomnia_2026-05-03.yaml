@@ -1,0 +1,379 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: API Restaurant
+meta:
+  id: wrk_1704f60963b2469ba71e5248428d6ee1
+  created: 1777763400014
+  modified: 1777763400014
+  description: ""
+collection:
+  - name: Products
+    meta:
+      id: fld_7d492b523d1142bcabc1522b9bf5b4f0
+      created: 1777763768404
+      modified: 1777765541940
+      sortKey: -1777763768404
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Index
+        meta:
+          id: req_1c2981c0030d415f9a88c275cd9a4d65
+          created: 1777763902924
+          modified: 1777843924707
+          isPrivate: false
+          description: ""
+          sortKey: -1777763902924
+        method: GET
+        parameters:
+          - name: name
+            value: sorvete
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_4e4628cb0d034dfbbc427bb9e57f1f40
+          created: 1777770650472
+          modified: 1777843904174
+          isPrivate: false
+          description: ""
+          sortKey: -1777770650472
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Sorvete de Chocolate",
+            	"price": 15
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/2"
+        name: Update
+        meta:
+          id: req_a871348392724b35a2549e0846c4f6bc
+          created: 1777820928825
+          modified: 1777821845158
+          isPrivate: false
+          description: ""
+          sortKey: -1777770650572
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Executivo de frango grelhado",
+            	"price": 60.50
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/1"
+        name: Delete
+        meta:
+          id: req_777cdf3432674bf2aa3877439bc9ed93
+          created: 1777822692267
+          modified: 1777823284812
+          isPrivate: false
+          description: ""
+          sortKey: -1777770650672
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: products
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Tables
+    meta:
+      id: fld_33b51ea4c6b74b3e81a12de2705edd14
+      created: 1777825750822
+      modified: 1777827512211
+      sortKey: -1777825750822
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Index
+        meta:
+          id: req_38aac863fa534a86b626caf048e03bef
+          created: 1777825825345
+          modified: 1777825850746
+          isPrivate: false
+          description: ""
+          sortKey: -1777825825345
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: tables-sessions
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Tables Sessions
+    meta:
+      id: fld_4fa92ffd1781481ea27b7b2375c40564
+      created: 1777827457158
+      modified: 1777827803132
+      sortKey: -1777827457158
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Open
+        meta:
+          id: req_d05cb3c168f64219bc799ed885aeee87
+          created: 1777827513398
+          modified: 1777844147371
+          isPrivate: false
+          description: ""
+          sortKey: -1777827513398
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"table_id": 4
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Index
+        meta:
+          id: req_6594c1634fd74af6a38aace966784883
+          created: 1777830706712
+          modified: 1777835151487
+          isPrivate: false
+          description: ""
+          sortKey: -1777830706712
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/1"
+        name: Close
+        meta:
+          id: req_23368bc641094e4ca1d63041ea4e3657
+          created: 1777831053982
+          modified: 1777831107757
+          isPrivate: false
+          description: ""
+          sortKey: -1777831053982
+        method: PATCH
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: tables-sessions
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+  - name: Orders
+    meta:
+      id: fld_a5b652fda1414ede9ce64d3dbeed6cee
+      created: 1777837407830
+      modified: 1777837513374
+      sortKey: -1777837407830
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}"
+        name: Create
+        meta:
+          id: req_1f805f2c4c98418d9bb4c7cc5da0d283
+          created: 1777837411203
+          modified: 1777844215544
+          isPrivate: false
+          description: ""
+          sortKey: -1777837411203
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"table_session_id": 4,
+            	"product_id": 23,
+            	"quantity": 2
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/table-session/4"
+        name: Index By Table Session
+        meta:
+          id: req_22f47b6fee6b40a7a904e879b988ca99
+          created: 1777840401515
+          modified: 1777844169592
+          isPrivate: false
+          description: ""
+          sortKey: -1777840401515
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/{{ _.RESOURCE }}/table-session/4/total"
+        name: "Show By Table Session "
+        meta:
+          id: req_dd799dd086f34cf494a9e2e7e7285f3e
+          created: 1777842065346
+          modified: 1777844249895
+          isPrivate: false
+          description: ""
+          sortKey: -1777842065346
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      RESOURCE: orders
+    environmentPropertyOrder:
+      "&":
+        - RESOURCE
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_d4d1e9cdbc88be2798e9ebc216cdecf50aca8f1d
+    created: 1777763400040
+    modified: 1777763400040
+environments:
+  name: Base Environment
+  meta:
+    id: env_d4d1e9cdbc88be2798e9ebc216cdecf50aca8f1d
+    created: 1777763400035
+    modified: 1777763400035
+    isPrivate: false
+  subEnvironments:
+    - name: Dev
+      meta:
+        id: env_75979ad4457a449dbb7fea379ced5f00
+        created: 1777763492174
+        modified: 1777765472134
+        isPrivate: false
+        sortKey: 1777763492174
+      data:
+        BASE_URL: localhost:3333
+      color: "#0ce430"
